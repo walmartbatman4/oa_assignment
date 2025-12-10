@@ -1,0 +1,22 @@
+product_id,name,category,price_usd,inventory
+101,Wireless Mouse,Electronics,24.99,320
+102,Mechanical Keyboard,Electronics,79.99,180
+103,USB-C Hub,Electronics,34.50,260
+104,Noise-Canceling Headphones,Electronics,129.00,140
+105,4K Monitor,Electronics,299.99,90
+106,Laptop Stand,Accessories,45.00,200
+107,Webcam 1080p,Electronics,59.95,150
+108,Ergonomic Chair,Furniture,189.00,75
+109,Desk Lamp,Home Office,39.99,220
+110,Portable SSD 1TB,Electronics,119.00,110
+111,Ceramic Mug,Home & Kitchen,12.00,400
+112,Stainless Water Bottle,Home & Kitchen,22.50,350
+113,Notebook Set,Stationery,9.99,500
+114,Gel Pen Pack,Stationery,7.50,480
+115,Wireless Charger,Electronics,29.99,210
+116,Smartwatch Band,Accessories,16.00,260
+117,Bluetooth Speaker,Electronics,54.00,130
+118,Travel Backpack,Accessories,74.99,160
+119,Yoga Mat,Fitness,25.00,190
+120,Foam Roller,Fitness,18.50,210
+

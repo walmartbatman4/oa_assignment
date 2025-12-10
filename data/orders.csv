@@ -1,0 +1,22 @@
+order_id,user_id,order_date,status,total_usd,payment_method,shipping_country
+5001,3,2024-06-01,shipped,129.00,card,Canada
+5002,1,2024-06-03,shipped,49.98,card,USA
+5003,7,2024-06-04,processing,299.99,paypal,South Korea
+5004,12,2024-06-05,shipped,59.95,card,Ireland
+5005,5,2024-06-06,cancelled,299.99,card,UK
+5006,9,2024-06-07,shipped,74.99,paypal,Brazil
+5007,14,2024-06-08,delivered,189.00,card,Bulgaria
+5008,10,2024-06-09,delivered,108.00,card,USA
+5009,2,2024-06-10,shipped,37.50,card,USA
+5010,6,2024-06-11,shipped,119.00,card,USA
+5011,15,2024-06-12,processing,79.98,card,France
+5012,8,2024-06-13,delivered,90.00,card,UAE
+5013,4,2024-06-14,delivered,159.98,card,Mexico
+5014,17,2024-06-15,shipped,75.00,card,Canada
+5015,20,2024-06-16,delivered,59.98,paypal,Australia
+5016,11,2024-06-17,processing,120.00,card,USA
+5017,13,2024-06-18,shipped,67.50,card,Japan
+5018,16,2024-06-19,delivered,129.00,card,USA
+5019,18,2024-06-20,shipped,37.00,card,Spain
+5020,19,2024-06-21,delivered,39.96,paypal,Morocco
+

@@ -1,0 +1,22 @@
+user_id,first_name,last_name,email,signup_date,country
+1,Alice,Chen,alice.chen@example.com,2024-01-05,USA
+2,Ben,Patel,ben.patel@example.com,2024-01-12,USA
+3,Carla,Gomez,carla.gomez@example.com,2024-02-03,Canada
+4,Diego,Ramirez,diego.ramirez@example.com,2024-02-18,Mexico
+5,Elena,Khan,elena.khan@example.com,2024-03-02,UK
+6,Fred,Nguyen,fred.nguyen@example.com,2024-03-15,USA
+7,Grace,Lee,grace.lee@example.com,2024-03-28,South Korea
+8,Hassan,Ali,hassan.ali@example.com,2024-04-09,UAE
+9,Isabel,Silva,isabel.silva@example.com,2024-04-21,Brazil
+10,Jamal,Owens,jamal.owens@example.com,2024-05-04,USA
+11,Karen,Smith,karen.smith@example.com,2024-05-17,USA
+12,Liam,O'Connor,liam.oconnor@example.com,2024-05-29,Ireland
+13,Mina,Tanaka,mina.tanaka@example.com,2024-06-10,Japan
+14,Niko,Petrov,niko.petrov@example.com,2024-06-23,Bulgaria
+15,Olivia,Martin,olivia.martin@example.com,2024-07-05,France
+16,Paul,Richards,paul.richards@example.com,2024-07-18,USA
+17,Quinn,Brown,quinn.brown@example.com,2024-07-31,Canada
+18,Rosa,Diaz,rosa.diaz@example.com,2024-08-12,Spain
+19,Samira,Haddad,samira.haddad@example.com,2024-08-25,Morocco
+20,Toby,Walker,toby.walker@example.com,2024-09-06,Australia
+

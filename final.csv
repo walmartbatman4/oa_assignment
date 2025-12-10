@@ -1,0 +1,21 @@
+user_id,first_name,last_name,email,signup_date,country,order_id,order_date,order_status,total_usd,payment_method,shipping_country,product_id,product_name,product_category,quantity,item_price_usd,line_total_usd
+1,Alice,Chen,alice.chen@example.com,2024-01-05,USA,5002,2024-06-03,shipped,49.98,card,USA,101,"Wireless Mouse",Electronics,2,24.99,49.98
+2,Ben,Patel,ben.patel@example.com,2024-01-12,USA,5009,2024-06-10,shipped,37.5,card,USA,114,"Gel Pen Pack",Stationery,5,7.5,37.5
+3,Carla,Gomez,carla.gomez@example.com,2024-02-03,Canada,5001,2024-06-01,shipped,129.0,card,Canada,104,"Noise-Canceling Headphones",Electronics,1,129.0,129.0
+4,Diego,Ramirez,diego.ramirez@example.com,2024-02-18,Mexico,5013,2024-06-14,delivered,159.98,card,Mexico,102,"Mechanical Keyboard",Electronics,2,79.99,159.98
+5,Elena,Khan,elena.khan@example.com,2024-03-02,UK,5005,2024-06-06,cancelled,299.99,card,UK,105,"4K Monitor",Electronics,1,299.99,299.99
+6,Fred,Nguyen,fred.nguyen@example.com,2024-03-15,USA,5010,2024-06-11,shipped,119.0,card,USA,110,"Portable SSD 1TB",Electronics,1,119.0,119.0
+7,Grace,Lee,grace.lee@example.com,2024-03-28,"South Korea",5003,2024-06-04,processing,299.99,paypal,"South Korea",105,"4K Monitor",Electronics,1,299.99,299.99
+8,Hassan,Ali,hassan.ali@example.com,2024-04-09,UAE,5012,2024-06-13,delivered,90.0,card,UAE,106,"Laptop Stand",Accessories,2,45.0,90.0
+9,Isabel,Silva,isabel.silva@example.com,2024-04-21,Brazil,5006,2024-06-07,shipped,74.99,paypal,Brazil,118,"Travel Backpack",Accessories,1,74.99,74.99
+10,Jamal,Owens,jamal.owens@example.com,2024-05-04,USA,5008,2024-06-09,delivered,108.0,card,USA,117,"Bluetooth Speaker",Electronics,2,54.0,108.0
+11,Karen,Smith,karen.smith@example.com,2024-05-17,USA,5016,2024-06-17,processing,120.0,card,USA,111,"Ceramic Mug","Home & Kitchen",10,12.0,120.0
+12,Liam,"O'Connor",liam.oconnor@example.com,2024-05-29,Ireland,5004,2024-06-05,shipped,59.95,card,Ireland,107,"Webcam 1080p",Electronics,1,59.95,59.95
+13,Mina,Tanaka,mina.tanaka@example.com,2024-06-10,Japan,5017,2024-06-18,shipped,67.5,card,Japan,112,"Stainless Water Bottle","Home & Kitchen",3,22.5,67.5
+14,Niko,Petrov,niko.petrov@example.com,2024-06-23,Bulgaria,5007,2024-06-08,delivered,189.0,card,Bulgaria,108,"Ergonomic Chair",Furniture,1,189.0,189.0
+15,Olivia,Martin,olivia.martin@example.com,2024-07-05,France,5011,2024-06-12,processing,79.98,card,France,109,"Desk Lamp","Home Office",2,39.99,79.98
+16,Paul,Richards,paul.richards@example.com,2024-07-18,USA,5018,2024-06-19,delivered,129.0,card,USA,104,"Noise-Canceling Headphones",Electronics,1,129.0,129.0
+17,Quinn,Brown,quinn.brown@example.com,2024-07-31,Canada,5014,2024-06-15,shipped,75.0,card,Canada,119,"Yoga Mat",Fitness,3,25.0,75.0
+18,Rosa,Diaz,rosa.diaz@example.com,2024-08-12,Spain,5019,2024-06-20,shipped,37.0,card,Spain,120,"Foam Roller",Fitness,2,18.5,37.0
+19,Samira,Haddad,samira.haddad@example.com,2024-08-25,Morocco,5020,2024-06-21,delivered,39.96,paypal,Morocco,113,"Notebook Set",Stationery,4,9.99,39.96
+20,Toby,Walker,toby.walker@example.com,2024-09-06,Australia,5015,2024-06-16,delivered,59.98,paypal,Australia,115,"Wireless Charger",Electronics,2,29.99,59.98
